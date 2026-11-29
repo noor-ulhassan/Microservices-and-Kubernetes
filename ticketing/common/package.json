@@ -1,6 +1,6 @@
 {
-  "name": "@rallycoding/common",
-  "version": "3.0.6",
+  "name": "@noortix/common",
+  "version": "1.0.3",
   "description": "",
   "main": "./build/index.js",
   "types": "./build/index.d.ts",
@@ -8,7 +8,7 @@
     "build/**/*"
   ],
   "scripts": {
-    "clean": "del ./build/*",
+    "clean": "del-cli ./build/*",
     "build": "npm run clean && tsc",
     "pub": "git add . && git commit -m \"Updates\" && npm version patch && npm run build && npm publish"
   },
@@ -26,6 +26,7 @@
     "cookie-session": "^2.1.0",
     "express": "^4.21.0",
     "express-validator": "^7.2.0",
-    "jsonwebtoken": "^9.0.2"
+    "jsonwebtoken": "^9.0.2",
+    "node-nats-streaming": "^0.3.2"
   }
 }
