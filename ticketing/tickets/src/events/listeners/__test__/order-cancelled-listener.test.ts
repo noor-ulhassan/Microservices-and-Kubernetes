@@ -19,6 +19,7 @@ const setup = async () => {
 
   const data: OrderCancelledEvent['data'] = {
     id: orderId,
+    version: 0,
     ticket: {
       id: ticket.id,
     },
